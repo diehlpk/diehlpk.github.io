@@ -228,9 +228,13 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 5. Asynchronous Many-Task systems for Exascale 2023 held in conjunction with [Euro-Par 2023](https://2023.euro-par.org/) ([Link](https://amte-workshop.github.io/2023))
 6. Workshop on Experimental and Computational Fracture Mechanics 2024 ([Link](https://wfm2024.usacm.org/)
 7. Asynchronous Many-Task systems for Exascale 2024 held in conjunction with [Euro-Par 2024](https://2024.euro-par.org/) ([Link](https://amte-workshop.github.io/2023))
-8. Workshop on Asynchronous Many-Task Systems and Applications 2024, [Link](https://wamta24.icl.utk.edu/) 
-9. Workshop on Asynchronous Many-Task Systems and Applications 2025, [Link](https://wamta25.github.io/) 
-10. Workshop on Asynchronous Many-Task Systems and Applications 2026, [Link](https://wamta26.stellar-group.org/) 
+8. Workshop on Asynchronous Many-Task Systems and Applications 2024, [Link](https://wamta-workshop.github.io/2024/) 
+9. Workshop on Asynchronous Many-Task Systems and Applications 2025, [Link](https://wamta-workshop.github.io/2025/) 
+10. Workshop on Asynchronous Many-Task Systems and Applications 2026, [Link](https://wamta-workshop.github.io/2026/)
+11. Asynchronous Many-Task systems for Exascale 2026 held in conjunction with [16th International Conference on Parallel
+Processing & Applied Mathematics](https://ppam.edu.pl/), [Link](https://amte-workshop.github.io/2026/)
+12. Workshop on Asynchronous Many-Task Systems and Applications 2027, [Link](https://wamta-workshop.github.io/2027/)
+13. Asynchronous Many-Task Systems and Productive Parallel Programming in the Era of AI Coding Agents held in conjunction with [ISC High Performance](https://isc-hpc.com), [Link](https://amte-workshop.github.io/2027/)
 
 ##### Meetings
 
