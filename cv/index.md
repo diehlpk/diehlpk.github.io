@@ -183,6 +183,8 @@ Also available as [PDF document]({{ site.url }}/assets/courses.pdf) with more de
 
 ##### Committee served
 
+1. Computing Frontiers 2027,  Technical Program Committee
+1. Supercomputing Asia 2027, Poster committee
 1. The 1st International Workshop on Agentic AI for HPC, Program Committee
 1. 3rd Annual Conference of the US Research Software Engineer Association, Publication committee chair
 1. Programming Frameworks, Technical Papers, Program Committee
