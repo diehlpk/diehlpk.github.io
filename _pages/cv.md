@@ -3,7 +3,8 @@ layout: page
 title: "Curriculum Vitae"
 permalink: /cv/
 description: "Curriculum vitae of Patrick Diehl"
-hide: false
+nav: true
+nav_order: 7
 last_modified_at: 2026-12-04
 ---
 
