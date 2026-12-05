@@ -2,36 +2,56 @@
 layout: page
 title: Courses
 ---
-Chronological order; most recent one first
 
-### Medical & Health Physics
+Courses are listed in reverse chronological order.
 
-#### MEDP-7098 Research Technologies and Methods @ [LSU](https://lsu.edu/)
+## Medical and Health Physics
 
-##### Course Objectives
+### MEDP 7098: Research Technologies and Methods  
+[Louisiana State University](https://www.lsu.edu/)
 
-* To teach basic research methods of relevance to thesis and dissertation research projects
-conducted by graduate students.
-* To teach graduate students how to prepare a written research proposal suitable for an MS or
-PhD research project and general examination.
+#### Course objectives
 
-##### Taught sessions
+- Introduce research methods relevant to thesis and dissertation projects
+  conducted by graduate students.
+- Teach students how to prepare a written research proposal suitable for an
+  M.S. or Ph.D. research project and general examination.
 
-Introduction to Linux, Introduction to Python, Introdution to C++, Introdcution to high performance computing clusters, and Introdcution to high performance programming approaches.
+#### Taught sessions
 
-* Materials: [Slides](https://github.com/diehlpkteaching/MEDP-7098)
+- Introduction to Linux
+- Introduction to Python
+- Introduction to C++
+- Introduction to high-performance computing clusters
+- Introduction to high-performance programming approaches
 
-### Mathematics
+- Materials: [Slides](https://github.com/diehlpkteaching/MEDP-7098)
 
-#### M4997 Parallel Computations Mathematics @ [LSU](https://lsu.edu/)
+## Mathematics
 
-This course will focus on the parallel implementation of computational mathematics problemsusing modern accelerated C++. The aim of this course is to learn how to quickly write useful efficient C++ programs. The students will not learn low-level C/C++ instead they will learn howto use high-level data structures, iterators, generic strings, and streams (including interactiveand file I/O) of the C++ ISO Standard library. In addition, highly-optimized linear algebra libraries are introduced since the course teaches to solve problems, instead of explaining low-level C++ and computer science algorithms, like sorting algorithms, which are provided in the C++ standard library.
+### MATH 4997: Parallel Computations  
+[Louisiana State University](https://www.lsu.edu/)
 
-* Courses: [Fall 2019](https://www.cct.lsu.edu/~pdiehl/teaching/2019/4977/), [Fall 2020](https://www.cct.lsu.edu/~pdiehl/teaching/2020/4997/), and
-[Fall 2021](https://www.cct.lsu.edu/~pdiehl/teaching/2021/4997/).
-* Materials: [Slides](https://github.com/diehlpkteaching/ParallelComputationMath), [Exercises](https://github.com/diehlpkteaching/ParallelComputationMathExercise), and [Lecture notes](https://github.com/diehlpkteaching/ParallelComputationMathScript)
+This course focuses on the parallel implementation of computational mathematics
+problems using modern, accelerator-aware C++. Its goal is to help students write
+useful and efficient C++ programs quickly.
 
+Rather than emphasizing low-level C/C++ programming, the course introduces
+high-level features of the ISO C++ standard library, including data structures,
+iterators, generic programming, strings, streams, and interactive and file I/O.
+The course also introduces highly optimized linear algebra libraries, allowing
+students to focus on solving computational mathematics problems instead of
+reimplementing standard algorithms already provided by the C++ standard library.
 
-### References
+- Course offerings: [Fall 2019](https://www.cct.lsu.edu/~pdiehl/teaching/2019/4977/),
+  [Fall 2020](https://www.cct.lsu.edu/~pdiehl/teaching/2020/4997/), and
+  [Fall 2021](https://www.cct.lsu.edu/~pdiehl/teaching/2021/4997/).
+- Materials: [Slides](https://github.com/diehlpkteaching/ParallelComputationMath),
+  [Exercises](https://github.com/diehlpkteaching/ParallelComputationMathExercise),
+  and [Lecture notes](https://github.com/diehlpkteaching/ParallelComputationMathScript).
 
-1. Diehl P, Brandt SR. Interactive C++ code development using C++ Explorer and GitHub Classroom for educational purposes. Concurrency and Computation: Practice and Experience. 2020 Oct 24:e6893.
+## References
+
+1. Diehl, P., and Brandt, S. R. “Interactive C++ Code Development Using
+   C++ Explorer and GitHub Classroom for Educational Purposes.” *Concurrency
+   and Computation: Practice and Experience*, 2020, e6893.

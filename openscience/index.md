@@ -15,7 +15,8 @@ For a complete list of publications, please visit my
 - Diehl, P., Nader, N., Moraru, M., and Brandt, S. R. *LLM Benchmarking with
   Llama 2: Evaluating Code Development Performance across Multiple Programming
   Languages.* Journal of Machine Learning for Modeling and Computing, 6(3),
-  2025. [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15832249.svg)](https://doi.org/10.5281/zenodo.15832249)
+  2025. 
+  [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15832249.svg)](https://doi.org/10.5281/zenodo.15832249)
 
 - Barai, A., Kamalakkannan, K., Diehl, P., Moraru, M.,
   Dominguez-Trujillo, J., Pritchard, H., Santhi, N.,
