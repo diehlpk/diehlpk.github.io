@@ -93,7 +93,7 @@ scholar:
   first_name: [Patrick]
   style: apa
   locale: en
-  source:  ./data/list/
+  source: ./data/list/
   bibliography: publications.bib
   bibliography_template: bib
   replace_strings: true
@@ -224,7 +224,7 @@ enable_masonry: true
 enable_math: false
 enable_tooltips: false
 enable_darkmode: true
-enable_navbar_social: false
+enable_navbar_social: true
 enable_project_categories: true
 enable_medium_zoom: true
 enable_progressbar: true
@@ -240,3 +240,7 @@ third_party_libraries:
     url:
       css: "https://cdn.jsdelivr.net/npm/academicons@{{version}}/css/academicons.min.css"
     version: "1.9.5"
+  scholar-icons:
+    url:
+      css: "https://cdn.jsdelivr.net/npm/scholar-icons@{{version}}/css/scholar-icons.css"
+    version: "1.0.3"
