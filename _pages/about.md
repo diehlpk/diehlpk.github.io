@@ -5,7 +5,7 @@ permalink: /
 subtitle: Quantum computing · high-performance computing · scientific software
 profile:
   align: right
-  image: profile.png
+  image: avatar.png
   image_circular: false
   more_info: >
     <p>Los Alamos, New Mexico</p>

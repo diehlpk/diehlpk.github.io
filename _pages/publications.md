@@ -6,8 +6,8 @@ nav: true
 nav_order: 2
 ---
 
-This list is generated from the site's BibTeX bibliography. It excludes talks
-and presentations, which remain available in the CV.
+This list is generated from the site's [BibTeX bibliography](https://raw.githubusercontent.com/diehlpk/diehlpk.github.io/refs/heads/main/data/list/publications.bib). It excludes talks
+and presentations, which remain available in the [PDF]({{ site.url }}/assets/cv.pdf).
 
 <div class="publications">
   {% bibliography %}
