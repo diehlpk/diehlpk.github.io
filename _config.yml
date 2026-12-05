@@ -1,20 +1,22 @@
-# Site wide configuration
+# Site-wide configuration
 
-title: Patrick Diehl
-locale: en_US
-description: Peronal website 
-  #logo: site-logo.png
-search_full_content: truee
-url: https://www.diehlpk.de
+title: "Patrick Diehl"
+locale: en-US
+description: "Personal website of Patrick Diehl, research scientist in quantum computing, high-performance computing, and computational science."
+# logo: site-logo.png
+search_full_content: true
+url: "https://www.diehlpk.de"
 
 # Jekyll configuration
 incremental: true
-permalink:   /:categories/:title/
-markdown:    kramdown
+permalink: /:categories/:title/
+markdown: kramdown
 highlighter: rouge
+
 sass:
   sass_dir: _sass
   style: compressed
+
 plugins:
   - jekyll-sitemap
   - jekyll-gist
@@ -31,8 +33,32 @@ kramdown:
 
 mathjax: false
 
-include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", ".less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules", "Gemfile", "Gemfile.lock", "LICENSE", "README.md", "vendor", "data" ]
+include:
+  - ".htaccess"
+
+exclude:
+  - "lib"
+  - "config.rb"
+  - "Capfile"
+  - "config"
+  - "log"
+  - "Rakefile"
+  - "Rakefile.rb"
+  - "tmp"
+  - ".less"
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - "test"
+  - "spec"
+  - "Gruntfile.js"
+  - "package.json"
+  - "node_modules"
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "LICENSE"
+  - "README.md"
+  - "vendor"
+  - "data"
 
 google_fonts:
   - name: "Source Sans Pro"
@@ -42,23 +68,17 @@ google_fonts:
 
 # Site owner
 owner:
-  name: Patrick Diehl
-  avatar: avatar.png
-  email: me@diehlpk.de
-  cv: https://www.diehlpk.de/assets/cv.pdf
-  github: diehlpk
-  linkedin: patrickdiehl
-  mastodon: https://mast.hpc.social/@diehlpk
-  orcid: https://orcid.org/0000-0003-3922-8419
-  gscholar: https://scholar.google.com/citations?user=TapM4vAAAAAJ&hl=en
-  arxiv: https://arxiv.org/a/0000-0003-3922-8419.html
-  calendar: https://www.diehlpk.de/calendar/
-  youtube: UCzNHuPcTiMMltS5IVCRHwHA
-  dblp: https://dblp.uni-trier.de/pid/187/0682.html?q=Patrick%20Diehl
-  google:
-    plus: #username
-    analytics: 
-    verify:
-    ad-client:
-    ad-slot:
+  name: "Patrick Diehl"
+  avatar: "avatar.png"
+  email: "me@diehlpk.de"
+  cv: "https://www.diehlpk.de/assets/cv.pdf"
+  github: "diehlpk"
+  linkedin: "patrickdiehl"
+  mastodon: "https://mast.hpc.social/@diehlpk"
+  orcid: "https://orcid.org/0000-0003-3922-8419"
+  gscholar: "https://scholar.google.com/citations?user=TapM4vAAAAAJ&hl=en"
+  arxiv: "https://arxiv.org/a/0000-0003-3922-8419.html"
+  calendar: "https://www.diehlpk.de/calendar/"
+  youtube: "UCzNHuPcTiMMltS5IVCRHwHA"
+  dblp: "https://dblp.uni-trier.de/pid/187/0682.html?q=Patrick%20Diehl"
   bing-verify:
