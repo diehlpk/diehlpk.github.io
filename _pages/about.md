@@ -13,6 +13,7 @@ news: false
 selected_papers: false
 social: true
 ---
+<link rel="me" href="https://mast.hpc.social/@diehlpk">
 
 I am a research scientist in the Quantum and Condensed Matter Physics Group
 (T-4), within the Theoretical Division and the Center for Quantum Computing at
