@@ -1,84 +1,216 @@
-# Site-wide configuration
+# -----------------------------------------------------------------------------
+# Site settings
+# -----------------------------------------------------------------------------
 
-title: "Patrick Diehl"
-locale: en-US
-description: "Personal website of Patrick Diehl, research scientist in quantum computing, high-performance computing, and computational science."
-# logo: site-logo.png
-search_full_content: true
+title: ""
+first_name: Patrick
+middle_name: ""
+last_name: Diehl
+contact_note: "The best way to reach me is by email."
+description: >
+  Personal website of Patrick Diehl, research scientist in quantum computing,
+  high-performance computing, and computational science.
+footer_text: >
+  Powered by <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a>
+  with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a>.
+keywords: quantum computing, high-performance computing, HPC, scientific software, Kokkos, HPX
+lang: en
+icon: favicon.ico
+apple_touch_icon:
 url: "https://www.diehlpk.de"
+baseurl: ""
+last_updated: true
+back_to_top: true
 
-# Jekyll configuration
-incremental: true
+# -----------------------------------------------------------------------------
+# al-folio v1 runtime
+# -----------------------------------------------------------------------------
+
+al_folio:
+  api_version: 1
+  style_engine: tailwind
+  tailwind:
+    version: 4.1.18
+    preflight: false
+    css_entry: assets/tailwind/app.css
+  features:
+    cv:
+      enabled: true
+    distill:
+      enabled: true
+  compat:
+    bootstrap:
+      enabled: false
+  upgrade:
+    channel: stable
+    auto_apply_safe_fixes: false
+  distill:
+    engine: distillpub-template
+    source: al-org-dev/distill-template#al-folio
+    allow_remote_loader: false
+# -----------------------------------------------------------------------------
+# Layout and content
+# -----------------------------------------------------------------------------
+
+navbar_fixed: true
+footer_fixed: false
+max_width: 980px
+search_enabled: true
+socials_in_search: true
+posts_in_search: true
+bib_search: false
+serve_og_meta: true
+serve_schema_org: true
+og_image:
+
+blog_name: Patrick Diehl
+blog_description: Notes, tutorials, and announcements on research software and high-performance computing.
+# Preserves the existing public URLs, such as /blog/building-hpx-on-rostam/.
 permalink: /:categories/:title/
+lsi: false
+
+collections:
+  books:
+    output: true
+  news:
+    output: true
+    defaults:
+      layout: post
+  projects:
+    output: true
+  teachings:
+    output: true
+
+# -----------------------------------------------------------------------------
+# Jekyll
+# -----------------------------------------------------------------------------
+
 markdown: kramdown
 highlighter: rouge
-
-sass:
-  sass_dir: _sass
-  style: compressed
-
-plugins:
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jekyll-seo-tag
-
 kramdown:
   input: GFM
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..2
-  enable_coderay: false
-
-mathjax: false
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: false
+      start_line: 1
 
 include:
-  - ".htaccess"
+  - _pages
 
 exclude:
-  - "lib"
-  - "config.rb"
-  - "Capfile"
-  - "config"
-  - "log"
-  - "Rakefile"
-  - "Rakefile.rb"
-  - "tmp"
-  - ".less"
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - "test"
-  - "spec"
-  - "Gruntfile.js"
-  - "package.json"
-  - "node_modules"
-  - "Gemfile"
-  - "Gemfile.lock"
-  - "LICENSE"
-  - "README.md"
-  - "vendor"
-  - "data"
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - MIGRATION.md
+  - vendor
+  - node_modules
 
-google_fonts:
-  - name: "Source Sans Pro"
-    weights: "400,400i,700,700i"
-  - name: "Lora"
-    weights: "400,400i,700,700i"
+keep_files:
+  - CNAME
 
-# Site owner
-owner:
-  name: "Patrick Diehl"
-  avatar: "avatar.png"
-  email: "me@diehlpk.de"
-  cv: "https://www.diehlpk.de/assets/cv.pdf"
-  github: "diehlpk"
-  linkedin: "patrickdiehl"
-  mastodon: "https://mast.hpc.social/@diehlpk"
-  orcid: "https://orcid.org/0000-0003-3922-8419"
-  gscholar: "https://scholar.google.com/citations?user=TapM4vAAAAAJ&hl=en"
-  arxiv: "https://arxiv.org/a/0000-0003-3922-8419.html"
-  calendar: "https://www.diehlpk.de/calendar/"
-  youtube: "UCzNHuPcTiMMltS5IVCRHwHA"
-  dblp: "https://dblp.uni-trier.de/pid/187/0682.html?q=Patrick%20Diehl"
-  bing-verify:
+theme: al_folio_core
+
+plugins:
+  - jekyll-3rd-party-libraries
+  - jekyll-archives-v2
+  - jekyll-cache-bust
+  - jekyll-email-protect
+  - jekyll-feed
+  - jekyll-get-json
+  - jekyll-imagemagick
+  - jekyll-jupyter-notebook
+  - jekyll-link-attributes
+  - jekyll-minifier
+  - jekyll-paginate-v2
+  - jekyll-regex-replace
+  - jekyll/scholar
+  - jekyll-sitemap
+  - jekyll-socials
+  - jekyll-tabs
+  - jekyll-terser
+  - jekyll-toc
+  - jekyll-twitter-plugin
+  - jemoji
+  - al_folio_core
+  - al_icons
+  - al_folio_cv
+  - al_folio_distill
+  - al_folio_upgrade
+  - al_folio_bootstrap_compat
+  - al_cookie
+  - al_analytics
+  - al_citations
+  - al_ext_posts
+  - al_img_tools
+  - al_search
+  - al_charts
+  - al_math
+  - al_comments
+  - al_newsletter
+  - al_email_protect
+  - al_marimo
+  - al_rtl
+
+defaults:
+  - scope:
+      path: assets
+    values:
+      sitemap: false
+
+sass:
+  style: compressed
+
+jekyll-minifier:
+  compress_javascript: false
+  compress_css: false
+  exclude: [robots.txt]
+
+terser:
+  compress:
+    drop_console: true
+
+jekyll-archives:
+  posts:
+    enabled: [year, tags, categories]
+    permalinks:
+      year: "/blog/:year/"
+      tags: "/blog/:type/:name/"
+      categories: "/blog/:type/:name/"
+
+external_links:
+  enabled: true
+  rel: external nofollow noopener
+  target: _blank
+  exclude:
+
+imagemagick:
+  enabled: false
+
+lazy_loading_images: true
+enable_google_verification: false
+enable_bing_verification: false
+enable_cookie_consent: false
+enable_masonry: true
+enable_math: false
+enable_tooltips: false
+enable_darkmode: true
+enable_navbar_social: false
+enable_project_categories: true
+enable_medium_zoom: true
+enable_progressbar: true
+enable_video_embedding: false
+
+third_party_libraries:
+  download: false
+  fontawesome:
+    url:
+      css: "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@{{version}}/css/all.min.css"
+    version: "7.2.0"
+  academicons:
+    url:
+      css: "https://cdn.jsdelivr.net/npm/academicons@{{version}}/css/academicons.min.css"
+    version: "1.9.5"
