@@ -1,11 +1,6 @@
-User-Agent: Googlebot
+User-agent: *
 Disallow: /about
 Disallow: /documents
 Disallow: /impressum
-Allow: /201*
-Allow: feed.xml
 
-User-Agent: *
-Disallow: /
-
-
+Sitemap: https://www.diehlpk.de/sitemap.xml
