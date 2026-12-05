@@ -12,5 +12,3 @@ nav: false
   loading="lazy"
 ></iframe>
 
-The previous version exposed a Google API key in the page source. This public
-calendar embed provides the same calendar without embedding a key.
