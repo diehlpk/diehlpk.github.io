@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Patrick Diehl — Curriculum Vitae"
+title: "Curriculum Vitae"
 permalink: /cv/
 description: "Curriculum vitae of Patrick Diehl"
 hide: false
