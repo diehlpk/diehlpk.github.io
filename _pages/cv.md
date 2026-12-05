@@ -324,7 +324,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 
 <a id="publications"></a>
 
-<details open>
+<details open markdown="1">
 <summary><strong>In Preparation</strong></summary>
 
 
@@ -338,7 +338,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Books</strong></summary>
 
 
@@ -346,7 +346,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Edited Books</strong></summary>
 
 1. P. Diehl, M. Rampp, E. Laure, and M. Schulz , editors. Asynchronous Many-Task Systems and Applications, Volume 16592 of Lecture Notes in Computer Science (LNCS). Springer, 2026.
@@ -363,7 +363,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 
 </details>
 
-<details open>
+<details open markdown="1">
 <summary><strong>Journal Articles</strong></summary>
 
 1. Sparsh Gupta, K. Kamalakkannan, Maxim Moraru, Galen Shipman and Patrick Diehl. From Legacy Fortran to Portable Kokkos: An Autonomous Agentic AI Workflow. IEEE Transactions on Software Engineering, [10.1109/TSE.2026.3752617](https://ieeexplore.ieee.org/document/11793270) [Preprint](https://arxiv.org/abs/2509.12443)
@@ -372,7 +372,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 1. Joseph Schuchart, Patrick Diehl, Michael Bauer, Aurelien Bouteiller, Gregor Daiss, Engin Kayraklioglu, Shreyas Khandekar, Thomas Herault, John Holmen, Ritvik Rao, Alexander Strack, Elliott Slaughter, Jennifer Spinti, Jeremy Thornock, Alex Aiken, Olivier Aumage, Martin Berzins, George Bosilca, Bradford Chamberlain, Hartmut Kaiser, and Laxmikant Kale. A Survey of Distributed Asynchronous Many-Task Models and Their Applications. ACM Comput. Surv. 2026. [10.1145/3840389](https://doi.org/10.1145/3840389) [Preprint](https://doi.org/10.36227/techrxiv.176652588.81044275/v1)
 1. P. Diehl, Y. W. Li, C. Junghans, J. K. Holmen, E. MacCarthy, S. Parete-Koon, Y. H. He, R. Hartman-Baker, C. Lively, K. Gott, L. Gupta, K. Streu, Y. Ghadar, P. Kinsley, J. Herriman, E. W. Draeger, V. Eijkhout, and S. Mehringer. Shaping the future workforce: Challenges and lessons learned in HPC education from national labs and computing centers. The Journal of Computational Science Education, 17:19–27, Mar. 2026. [10.22369/issn.2153-4136/17/1/3](https://doi.org/10.22369/issn.2153-4136/17/1/3) [Preprint](https://osf.io/preprints/edarxiv/sua4v_v1)
 1. G. Daiß, P. Diehl, J. Yan, J. K. Holmen, R. Gayatri, C. Junghans, A. Straub, J. R. Hammond, D. Marcello, M. Tsuji, D. Pflüger, and H. Kaiser. Asynchronous-many-task systems: Challenges and opportunities - Scaling an AMR astrophysics code on exascale machines using Kokkos and HPX. The International Journal of High Performance Computing Applications, 2025. [10.1177/1094342025138650](https://doi.org/10.1177/109434202513865) [Preprint](https://arxiv.org/abs/2412.15518)
-1. J. Frank, A. Straub, S. Shiber, P. Amini, D. C. Marcello, P. Diehl, T. Ertl, F. Sadlo, and S. Frey. Visualizing the mass transfer flow in direct-impact accretion. Monthly Notices of the Royal Astronomical Society, 543(4):4003–4019, 10 2025. [10.1093/mnras/staf1694] (https://doi.org/10.1093/mnras/staf1694) [Preprint](https://arxiv.org/abs/2509.21610)
+1. J. Frank, A. Straub, S. Shiber, P. Amini, D. C. Marcello, P. Diehl, T. Ertl, F. Sadlo, and S. Frey. Visualizing the mass transfer flow in direct-impact accretion. Monthly Notices of the Royal Astronomical Society, 543(4):4003–4019, 10 2025. [10.1093/mnras/staf1694](https://doi.org/10.1093/mnras/staf1694) [Preprint](https://arxiv.org/abs/2509.21610)
 1. P. Diehl, N. Nader, M. Moraru, and S. R. Brandt. LLM Benchmarking with LLaMA2: Evaluating Code Development Performance Across Multiple Programming Languages. Journal of Machine Learning for Modeling and Computing, 6(3):95–129, 2025. [10.1615/JMachLearnModelComput.2025058957](https://doi.org/10.1615/JMachLearnModelComput.2025058957) [Preprint](https://arxiv.org/abs/2504.03665)
 1. Diehl, P , Soneson, C , Kurchin, R , Mounce, R & Katz, D. The Journal of Open Source Software (JOSS): Bringing Open-Source Software Practices to the Scholarly Publishing Community for Authors, Reviewers, Editors, and Publishers. Journal of Librarianship and Scholarly Communication. 2025 2; 12(2) [10.31274/jlsc.18285](https://www.iastatedigitalpress.com/jlsc/article/id/18285/#)
 1. Prashant K. Jha, Patrick Diehl, Robert Lipton, Nodal finite element approximation of peridynamics, Computer Methods in Applied Mechanics and Engineering, 2025 [10.1016/j.cma.2024.117519](https://doi.org/10.1016/j.cma.2024.117519), [Preprint](https://arxiv.org/abs/2403.05501)
@@ -411,7 +411,7 @@ Fracture Mechanics, 197 (2018), pp. 21–26. [10.1016/j.engfracmech.2018.04.030]
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Series and Conference Contributions</strong></summary>
 
 1. P. Diehl, N. Nader and D. Gupta, LLM-HPC++: Evaluating LLM-Generated Modern C++ and MPI+OpenMP Codes for Scalable Mandelbrot Set Computation, 2026 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW), New Orleans, LA, USA, 2026, pp. 421-430, [10.1109/IPDPSW71298.2026.00075](https://ieeexplore.ieee.org/document/11652001) [Preprint](https://arxiv.org/abs/2512.17023)
@@ -468,7 +468,7 @@ Springer, 2014, pp. 81–95 [Link](https://link.springer.com/chapter/10.1007/978
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Short Papers</strong></summary>
 
 1. S. R. Brandt and P. Diehl. Locking Down Science Gateways. In Proceedings of Gateways 2024. Science Gateways Community Institute (SGCI), 2024 [Link](https://zenodo.org/records/13868761)
@@ -479,7 +479,7 @@ Springer, 2014, pp. 81–95 [Link](https://link.springer.com/chapter/10.1007/978
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Technical Reports</strong></summary>
 
 1. P. Diehl, Porting Octo-Tiger, an astrophysics program simulating the evolution of star systems based on the fast multipole method on adaptive Octrees, HPCI User Report, [Link](https://www.hpci-office.jp/output/hp210311/outcome.pdf?1668567633)
@@ -494,7 +494,7 @@ runtime systems, tech. rep., arXiv, 2020. [Link](https://arxiv.org/abs/2002.0797
 </details>
 
 <a id="invited-talks-and-presentations"></a>
-<details>
+<details markdown="1">
 <summary><strong>Invited Talks and Presentations</strong></summary>
 
 1. P. Diehl. Porting and Benchmarking Chapel on Emerging RISC-V Hardware: An HPC Viability Study. International Workshop on RISC-V for HPC held in conjunction with the International Conference on High Performance Computing, Network, Storage, and Analysis 2026, 2026-11-20, Chicago,
@@ -605,7 +605,7 @@ Applications. Particles 2013, 2013-09-18–2013-09-20, Stuttgart, Germany.
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Posters</strong></summary>
 
 
@@ -615,7 +615,7 @@ Applications. Particles 2013, 2013-09-18–2013-09-20, Stuttgart, Germany.
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><strong>Raw Experimental Data</strong></summary>
 
 
