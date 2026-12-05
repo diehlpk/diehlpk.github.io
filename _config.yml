@@ -15,7 +15,9 @@ footer_text: >
   with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a>.
 keywords: quantum computing, high-performance computing, HPC, scientific software, Kokkos, HPX
 lang: en
-icon: favicon.ico
+# Use the portable emoji favicon for now. A custom image can be reintroduced
+# after the al_folio_core cache-bust issue for custom favicon paths is resolved.
+icon: "⚛️"
 apple_touch_icon:
 url: "https://www.diehlpk.de"
 baseurl: ""
@@ -33,6 +35,10 @@ al_folio:
     version: 4.1.18
     preflight: false
     css_entry: assets/tailwind/app.css
+  distill:
+    engine: distillpub-template
+    source: al-org-dev/distill-template#al-folio
+    allow_remote_loader: false
   features:
     cv:
       enabled: true
@@ -44,10 +50,7 @@ al_folio:
   upgrade:
     channel: stable
     auto_apply_safe_fixes: false
-  distill:
-    engine: distillpub-template
-    source: al-org-dev/distill-template#al-folio
-    allow_remote_loader: false
+
 # -----------------------------------------------------------------------------
 # Layout and content
 # -----------------------------------------------------------------------------
@@ -80,6 +83,29 @@ collections:
     output: true
   teachings:
     output: true
+
+# -----------------------------------------------------------------------------
+# Publications
+# -----------------------------------------------------------------------------
+
+scholar:
+  last_name: [Diehl]
+  first_name: [Patrick]
+  style: apa
+  locale: en
+  source:  ./data/list/
+  bibliography: publications.bib
+  bibliography_template: bib
+  replace_strings: true
+  join_strings: true
+  use_raw_bibtex_entry: false
+  details_dir: bibliography
+  details_link: Details
+  # The bibliography also preserves talks and presentations. They stay in the
+  # data file but are intentionally excluded from the publications views.
+  query: "!@misc && !@*[hidden]"
+  group_by: year
+  group_order: descending
 
 # -----------------------------------------------------------------------------
 # Jekyll

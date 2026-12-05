@@ -33,4 +33,5 @@ the `www.diehlpk.de` custom domain.
 - `_data/socials.yml` holds public profile identifiers.
 
 The former LaTeX source tree is intentionally not included in this migration.
-See `MIGRATION.md` for the removal checklist and the next publication/CV phase.
+Its BibTeX publication data has been imported independently into
+`_bibliography/papers.bib`. See `MIGRATION.md` for the removal checklist.
