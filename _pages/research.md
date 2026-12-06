@@ -24,3 +24,5 @@ scientific applications.
 
 Peridynamic material models, nonlocal and multiscale numerical methods, and
 verification of simulations against experiments.
+
+{% include figure.liquid path="assets/img/peridynamics-fracture.png" class="img-fluid rounded z-depth-1" zoomable=true %}
