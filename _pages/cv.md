@@ -341,72 +341,21 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 <details markdown="1">
 <summary><strong>Books</strong></summary>
 
-
-1. P. Diehl, S. R. Brandt, and H. Kaiser. Parallel C++ – Efficient and Scalable High-Performance Parallel Programming Using HPX, volume 1. Springer Cham, 2024. [Link](https://link.springer.com/book/9783031543685) and [Code](https://github.com/ModernCPPBook/Examples)
+{% bibliography -f publications -q @book --group_by none %}
 
 </details>
 
 <details markdown="1">
 <summary><strong>Edited Books</strong></summary>
 
-1. P. Diehl, M. Rampp, E. Laure, and M. Schulz , editors. Asynchronous Many-Task Systems and Applications, Volume 16592 of Lecture Notes in Computer Science (LNCS). Springer, 2026.
-1. S. Caino-Lores, D. Zeinalipour, T. D. Doudali, D. E. Singh, G. E. M. Garzón, L. Sousa, D. Andrade, T. Cucinotta, D. D’Ambrosio, P. Diehl, M. F. Dolz, A. Jukan, R. Montella, M. Nardelli, M. Garcia-Gasulla, and S. Neuwirth, editors. Euro-Par 2024: Parallel Processing Workshops (Volume 2), volume 15386 of Lecture Notes in Computer Science (LNCS). Springer, 2025.
-1. S. Caino-Lores, D. Zeinalipour, T. D. Doudali, D. E. Singh, G. E. M. Garzón, L. Sousa, D. Andrade, T. Cucinotta, D. D’Ambrosio, P. Diehl, M. F. Dolz, A. Jukan, R. Montella, M. Nardelli, M. Garcia-Gasulla, and S. Neuwirth, editors. Euro-Par 2024: Parallel Processing Workshops (Volume 1), volume 15385 of Lecture Notes in Computer Science (LNCS). Springer, 2025.
-1. P. Diehl, J. Schuchart, P. Valero-Lara, and G. Bosilca, editors. Asynchronous Many-Task Systems and Applications, Volume 14626  of Lecture Notes in Computer Science (LNCS). Springer, 2024.
-1. D. Blanco Heras, G. Pallis, H. Herodotou, D. Balouek, P. Diehl, T. Cojean, K. Fürlinger, M. H. Kirbey, M. Nardelli, P. Di Sanzo, and Zeinalipour, Demetris, editors. Euro-Par 2023 International Workshops, Limassol, Cypress, 28 August – 1 September, 2023 Revised Selected Papers, volume 14351 of Lecture Notes in Computer Science (LNCS). Springer, 2023.
-1. D. Blanco Heras, G. Pallis, H. Herodotou, D. Balouek, P. Diehl, T. Cojean, K. Fürlinger, M. H. Kirbey, M. Nardelli, P. Di Sanzo, and e. Zeinalipour, Demetris, editors. Euro-Par 2023 International Workshops, Limassol, Cypress, 28 August – 1 September, 2023 Revised Selected Papers, volume 14352 of Lecture Notes in Computer Science (LNCS). Springer, 2023.
-1. P. Diehl and R. F. da Silva, editors. Science Gateways: Accelerating Research and Education–Part II, volume 25 of Computing in Science & Engineering. IEEE, 2023.
-1. P. Diehl and R. F. da Silva, editors. Science Gateways: Accelerating Research and Education–Part I, volume 25 of Computing in Science & Engineering. IEEE, 2023.
-1. P. Diehl, P. Thoman, H. Kaiser, and K. Laxmikant, editors. Asynchronous Many-Task Systems and Applications, Volume 13861 of Lecture Notes in Computer Science (LNCS). Springer, 2023.
-1. J. Singer, Y. Elkhatib, D. B. Heras, P. Diehl, N. Brown, and Aleksandar Ilic, editors. Euro-Par 2022 International Workshops, Glasgow, UK, August 22–26, 2022, Revised Selected Papers, volume 13835 of Lecture Notes in Computer Science (LNCS). Springer, 2022.
-1. R. Chaves, D. B. Heras, A. Ilic, D. Unat, R. M. Badia, A. Bracciali, P. Diehl, A. Dubey, O. Sangyoon, S. L. Scott, and L. Ricci, editors. Euro-Par 2021: Parallel Processing Workshops (Euro-Par 2021 International Workshops, Lisbon, Portugal, August 30-31, 2021, Revised Selected Papers), volume 13098 of Lecture Notes in Computer Science (LNCS). Springer, 2021
+{% bibliography -f publications -q @proceedings --group_by none %}
 
 </details>
 
 <details open markdown="1">
 <summary><strong>Journal Articles</strong></summary>
 
-1. Sparsh Gupta, K. Kamalakkannan, Maxim Moraru, Galen Shipman and Patrick Diehl. From Legacy Fortran to Portable Kokkos: An Autonomous Agentic AI Workflow. IEEE Transactions on Software Engineering, [10.1109/TSE.2026.3752617](https://ieeexplore.ieee.org/document/11793270) [Preprint](https://arxiv.org/abs/2509.12443)
-1. Warrick Ball, Patrick Diehl, Daniel S. Katz, Richard Littauer, Kyle E. Niemeyer, Arfon Smith, and Charlotte Soneson. The Journal of Open Source Software (JOSS): An open community and platform providing credit to software developers in the time of GenAI. Electronic Communications of the EASST, 86(1), 2026 [10.14279/eceasst.v86.1.2818](https://doi.org/10.14279/eceasst.v86.1.2818)
-1. Steven R. Brandt, Max Morris, Patrick Diehl, Christopher Bowen, Jacob Tucker, Lauren Bristol, and Golden G. Richard III. Locking down science gateways with Landlock and Seccomp. *SN Computer Science*, 2026. [10.1007/s42979-026-05332-7](https://doi.org/10.1007/s42979-026-05332-7), [Preprint](https://arxiv.org/abs/2509.18548)
-1. Joseph Schuchart, Patrick Diehl, Michael Bauer, Aurelien Bouteiller, Gregor Daiss, Engin Kayraklioglu, Shreyas Khandekar, Thomas Herault, John Holmen, Ritvik Rao, Alexander Strack, Elliott Slaughter, Jennifer Spinti, Jeremy Thornock, Alex Aiken, Olivier Aumage, Martin Berzins, George Bosilca, Bradford Chamberlain, Hartmut Kaiser, and Laxmikant Kale. A Survey of Distributed Asynchronous Many-Task Models and Their Applications. ACM Comput. Surv. 2026. [10.1145/3840389](https://doi.org/10.1145/3840389) [Preprint](https://doi.org/10.36227/techrxiv.176652588.81044275/v1)
-1. P. Diehl, Y. W. Li, C. Junghans, J. K. Holmen, E. MacCarthy, S. Parete-Koon, Y. H. He, R. Hartman-Baker, C. Lively, K. Gott, L. Gupta, K. Streu, Y. Ghadar, P. Kinsley, J. Herriman, E. W. Draeger, V. Eijkhout, and S. Mehringer. Shaping the future workforce: Challenges and lessons learned in HPC education from national labs and computing centers. The Journal of Computational Science Education, 17:19–27, Mar. 2026. [10.22369/issn.2153-4136/17/1/3](https://doi.org/10.22369/issn.2153-4136/17/1/3) [Preprint](https://osf.io/preprints/edarxiv/sua4v_v1)
-1. G. Daiß, P. Diehl, J. Yan, J. K. Holmen, R. Gayatri, C. Junghans, A. Straub, J. R. Hammond, D. Marcello, M. Tsuji, D. Pflüger, and H. Kaiser. Asynchronous-many-task systems: Challenges and opportunities - Scaling an AMR astrophysics code on exascale machines using Kokkos and HPX. The International Journal of High Performance Computing Applications, 2025. [10.1177/1094342025138650](https://doi.org/10.1177/109434202513865) [Preprint](https://arxiv.org/abs/2412.15518)
-1. J. Frank, A. Straub, S. Shiber, P. Amini, D. C. Marcello, P. Diehl, T. Ertl, F. Sadlo, and S. Frey. Visualizing the mass transfer flow in direct-impact accretion. Monthly Notices of the Royal Astronomical Society, 543(4):4003–4019, 10 2025. [10.1093/mnras/staf1694](https://doi.org/10.1093/mnras/staf1694) [Preprint](https://arxiv.org/abs/2509.21610)
-1. P. Diehl, N. Nader, M. Moraru, and S. R. Brandt. LLM Benchmarking with LLaMA2: Evaluating Code Development Performance Across Multiple Programming Languages. Journal of Machine Learning for Modeling and Computing, 6(3):95–129, 2025. [10.1615/JMachLearnModelComput.2025058957](https://doi.org/10.1615/JMachLearnModelComput.2025058957) [Preprint](https://arxiv.org/abs/2504.03665)
-1. Diehl, P , Soneson, C , Kurchin, R , Mounce, R & Katz, D. The Journal of Open Source Software (JOSS): Bringing Open-Source Software Practices to the Scholarly Publishing Community for Authors, Reviewers, Editors, and Publishers. Journal of Librarianship and Scholarly Communication. 2025 2; 12(2) [10.31274/jlsc.18285](https://www.iastatedigitalpress.com/jlsc/article/id/18285/#)
-1. Prashant K. Jha, Patrick Diehl, Robert Lipton, Nodal finite element approximation of peridynamics, Computer Methods in Applied Mechanics and Engineering, 2025 [10.1016/j.cma.2024.117519](https://doi.org/10.1016/j.cma.2024.117519), [Preprint](https://arxiv.org/abs/2403.05501)
-1. Sagiv Shiber, Orsola De Marco, Patrick M Motl, Bradley Munson, Dominic C Marcello, Juhan Frank, Patrick Diehl, Geoffrey C Clayton, Bennett N Skinner, Hartmut Kaiser, Gregor Daiß, Dirk Pflüger, Jan E Staff, Hydrodynamic simulations of white dwarf-white dwarf mergers and the origin of R Coronae Borealis stars, Monthly Notices of the Royal Astronomical Society, 2024 [10.1093/mnras/stae2343](https://doi.org/10.1093/mnras/stae2343), [Preprint](https://arxiv.org/abs/2405.13101)
-1. N. Nader, P. Diehl, M. D’Elia, C. Glusa, and S. Prudhomme. ML-based identification of the interface regions for coupling local and nonlocal models. Journal of Machine Learning for Modeling and Computing, 2024 [10.1615/JMachLearnModelComput.2024053706](https://doi.org/10.1615/JMachLearnModelComput.2024053706), [Preprint](https://arxiv.org/abs/2404.15388)
-1. P. Diehl, S. R. Brandt, and H. Kaiser. Shared Memory Parallelism in Modern C++ and HPX. SN Computer Science, 5(5):459, April 2024 [10.1007/s42979-024-02769-6](https://link.springer.com/article/10.1007/s42979-024-02769-6)
-1. P. Diehl, G. Daiß, K. Huck, D. Marcello, S. Shiber, H. Kaiser, and D. Pflüger. Simulating stellar merger using HPX/Kokkos on A64FX on Supercomputer Fugaku. The Journal of Supercomputing, 2024 [10.1007/s11227-024-06113-w](https://doi.org/10.1007/s11227-024-06113-w)
-1. M. Birner, P. Diehl, R. Lipton, and M. A. Schweitzer. A multiscale fracture model using peridynamic enrichment of finite elements within an adaptive partition of unity: Experimental validation. Mechanics Research Communications, 2024. [10.1016/j.mechrescom.2024.104275](https://doi.org/10.1016/j.mechrescom.2024.104275)
-1. Bhattacharya, D., Lipton, R. and  Diehl, P. Quasistatic fracture evolution using a nonlocal cohesive model. Int J Fract (2023). [10.1007/s10704-023-00711-0](https://doi.org/10.1007/s10704-023-00711-0), [Preprint](https://arxiv.org/abs/2212.08753)
-1. Littlewood, David J., Parks, Michael L., Foster, John T., Mitchell, John A. and Diehl, Patrick. The Peridigm Meshfree Peridynamics Code. J Peridyn Nonlocal Model (2023). J Peridyn Nonlocal Model (2022), [10.1007/s42102-023-00100-0](https://link.springer.com/article/10.1007/s42102-023-00100-0)
-1. Diehl, P, Lipton, R. Quasistatic fracture using nonlinear-nonlocal elastostatics with explicit tangent stiffness matrix. Int J Numer Methods Eng. 2022; 1-26. [10.1002/nme.7005](https://doi.org/10.1002/nme.7005), [Preprint](https://engrxiv.org/3je6b/)
-1. Diehl, P., Prudhomme, S. Coupling Approaches for Classical Linear Elasticity and Bond-Based Peridynamic Models. J Peridyn Nonlocal Model (2022), [10.1007/s42102-022-00083-4](https://link.springer.com/article/10.1007/s42102-022-00083-4), [Preprint](https://arxiv.org/abs/2203.09934)
-1. P. Diehl, R. Lipton, T. Wick, and M. Tyagi. A comparative review of peridynamics and phase-field models for engineering fracture mechanics. Computational Mechanics, Feb 2022, [10.1007/s00466-022-02147-0](https://doi.org/10.1007/s00466-022-02147-0), [Preprint](https://engrxiv.org/gty2b/)
-1. Diehl, Patrick and Steven R. Brandt. "Interactive C++ code development using C++Explorer and GitHub classroom for educational purposes", Concurrency and Computation: Practice and Experience, 2022, [10.1002/cpe.6893](https://doi.org/10.1002/cpe.6893), [Preprint](https://edarxiv.org/5te23/)
-1. M. Birner, P. Diehl, R. Lipton, and M. A. Schweitzer. A fracture multiscale model for peridynamic enrichment within the partition of unity method. Advances in Engineering Software, 176, Nov 2022. [10.1016/j.advengsoft.2022.103](https://doi.org/10.1016/j.advengsoft.2022.103360), [Preprint](https://arxiv.org/abs/2108.02336)
-1. Diehl, Patrick, et al. "Octo-Tiger’s New Hydro Module and Performance Using HPX+ CUDA on ORNL’s Summit." 2021 IEEE International Conference on Cluster Computing (CLUSTER). IEEE, 2021,  [10.1109/Cluster48925.2021.00059](https://doi.org/10.1109/Cluster48925.2021.00059), [Preprint](https://arxiv.org/abs/2107.10987)
-1. Jha et al., (2021). NLMech: Implementation of finite difference/meshfree discretization of nonlocal fracture models. Journal of Open Source Software, 6(65), 3020, [10.21105/joss.03020](https://doi.org/10.21105/joss.03020)
-1.  P. Diehl, D. Marcello, P. Armini, H. Kaiser, S. Shiber, G. C. Clayton, J. Frank, G. Daiss,D. Pflueger, D. C. Eder, A. Koniges, and K. Huck. Performance measurements within asynchronous task-based runtime systems: A double white dwarf merger as an application. Computing in Science & Engineering, 2021. [10.1109/MCSE.2021.3073626](https://doi.org/10.1109/MCSE.2021.3073626), [Preprint](https://arxiv.org/abs/2102.00223)
-1. D. C. Marcello, S. Shiber, O. De Marco, J. Frank, G. C. Clayton, P. M. Motl, P. Diehl, and H. Kaiser. Octo-Tiger: a new, 3D hydrodynamic code for stellar mergers that uses HPX parallelisation. Monthly Notices of the Royal Astronomical Society, 04 2021, [10.1093/mnras/stab937](https://doi.org/10.1093/mnras/stab937), [Preprint](https://arxiv.org/abs/2101.08226)
-1. P. Diehl, P. K. Jha, H. Kaiser, R. Lipton, and M. Lévesque. An asynchronous and task-based implementation of peridynamics utilizing hpx—the C++ standard library for parallelism and concurrency. SN Applied Sciences, 2(12):2144, 2020, [10.1007/s42452-020-03784-x](https://doi.org/10.1007/s42452-020-03784-x), [Preprint](https://arxiv.org/abs/1806.06917).
-1. S. Prudhomme and P. Diehl. On the treatment of boundary conditions for bond-based peridynamic models. Computer Methods in Applied Mechanics and Engineering, 372:113391, 2020. [10.1016/j.cma.2020.113391](https://doi.org/10.1016/j.cma.2020.113391), [Preprint](https://arxiv.org/abs/2008.09725)
-1. Kaiser et al., (2020). HPX - The C++ Standard Library for Parallelism and Concurrency. Journal of Open Source Software, 5(53), 2352, [10.21105/joss.02352](https://doi.org/10.21105/joss.02352)
-1. Rolland Delorme, Patrick Diehl, Ilyass Tabiai, Louis Laberge Lebel, and Martin
-Lévesque. Extracting constitutive mechanical parameters in linear elasticity using the virtual fields method within the ordinary state-based peridynamic framework. Journal of Peridynamics and Nonlocal Modeling, Jan 2020. [Link](https://link.springer.com/article/10.1007%2Fs42102-019-00025-7), [Preprint](https://engrxiv.org/uv8m7/)
-1. Daiß G, Amini P, Biddiscombe J, Diehl P, Frank J, Huck K, Kaiser H, Marcello D, Pfander D, Pfüger D. From piz daint to the stars: simulation of stellar mergers using high-level abstractions. In Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis 2019 Nov 17 (p. 62). ACM. [10.1145/3295500.3356221](https://doi.org/10.1145/3295500.3356221), [Preprint](https://arxiv.org/abs/1908.03121)
-1. I. Tabiai, G. Tkachev, P. Diehl, S. Frey, T. Ertl, D. Therrieault, and M. Lévesque, Hybrid image processing approach for autonomous crack area detection and tracking using
-local digital image correlation results applied to single-fiber interfacial debonding, Engineering Fracture Mechanics, 216 (2019). [10.1016/j.engfracmech.2019.106485](https://doi.org/10.1016/j.engfracmech.2019.106485)
-1. Patrick Diehl, Serge Prudhomme, and Martin Lévesque. A review of benchmark experiments for the validation of peridynamics models. Journal of Peridynamics and
-Nonlocal Modeling, 1(1):14–35, 2019 [10.1007/s42102-018-0004-x](https://doi.org/10.1007/s42102-018-0004-x), [Preprint](https://doi.org/10.31224/osf.io/k7jc2)
-1. P. Diehl, I. Tabiai, F. W. Baumann, D. Therriault, and M. Levesque, Long
-term availability of raw experimental data in experimental fracture mechanics, Engineering
-Fracture Mechanics, 197 (2018), pp. 21–26. [10.1016/j.engfracmech.2018.04.030](https://doi.org/10.1016/j.engfracmech.2018.04.030), [Preprint](https://arxiv.org/abs/1803.07622)
-1. M. Bußler, P. Diehl, D. Pflüger, S. Frey, F. Sadlo, T. Ertl, and M. A. Schweitzer, Visualization of Fracture Progression in Peridynamics, Computer & Graphics, 67 (2017), pp. 45–57. [Link](https://doi.org/10.1016/j.cag.2017.05.003), [Results](https://youtu.be/KfOKVWmDqRw), [Demo](https://youtu.be/0x2TDbetZB4).
-1. P. Diehl, F. Franzelin, D. Pflüger, and G. C. Ganzenmüller, Bond-based peridynamics: a quantitative study of Mode I crack opening, International Journal of Fracture, 2 (2016), pp. 157–170. [10.1007/s10704-016-0119-5](http://dx.doi.org/10.1007/s10704-016-0119-5).
+{% bibliography -f publications -q @article --group_by none %}
 
 
 </details>
@@ -414,56 +363,7 @@ Fracture Mechanics, 197 (2018), pp. 21–26. [10.1016/j.engfracmech.2018.04.030]
 <details markdown="1">
 <summary><strong>Series and Conference Contributions</strong></summary>
 
-1. P. Diehl, N. Nader and D. Gupta, LLM-HPC++: Evaluating LLM-Generated Modern C++ and MPI+OpenMP Codes for Scalable Mandelbrot Set Computation, 2026 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW), New Orleans, LA, USA, 2026, pp. 421-430, [10.1109/IPDPSW71298.2026.00075](https://ieeexplore.ieee.org/document/11652001) [Preprint](https://arxiv.org/abs/2512.17023)
-1. T.R. Lahnor, M. Reitz, J. Posner, P. Diehl. Exploring Performance-Productivity Trade-Offs in AMT Runtimes: A Task Bench Study of Itoyori, ItoyoriFBC, HPX, and MPI. Asynchronous Many-Task Systems and Applications. WAMTA 2026. Lecture Notes in Computer Science, vol 16592. Springer [10.1007/978-3-032-27676-6_1](https://doi.org/10.1007/978-3-032-27676-6_1) [Preprint](https://arxiv.org/abs/2601.14608)
-1. A. Mhatre, N. Nader, P. Diehl, and D. Gupta. Can LLMs Find Bugs in
-Code? An Evaluation from Beginner Errors to Security Vulnerabilities in
-Python and C++. In SoutheastCon 2026, 2026. [10.1109/SoutheastCon63549.2026.11476483](https://doi.org/10.1109/SoutheastCon63549.2026.11476483) [Preprint](https://arxiv.org/abs/2508.16419)
-1. N. Nader, P. Diehl, S. Brandt, and H. Kaiser. LLM & HPC: Benchmarking DeepSeek’s Performance in High-Performance Computing Tasks, In S. Neuwirth, A. K. Paul, T. Weinzierl, and E. C. Carson, editors, High
-Performance Computing, pages 626–638, Cham, 2026. Springer Nature
-Switzerland. [10.1007/978-3-032-07612-0_48](https://doi.org/10.1007/978-3-032-07612-0_48) [Preprint](https://arxiv.org/abs/2504.03665)
-1. Atre, S., Taylor, C., Diehl, P., Kaiser, H. (2026). Closing a Source Complexity Gap Between Chapel and HPX. In: Diehl, P., Cao, Q., Herault, T., Bosilca, G. (eds) Asynchronous Many-Task Systems and Applications. WAMTA 2025. Lecture Notes in Computer Science, vol 15690. Springer, Cham. [10.1007/978-3-031-97196-9_3](https://doi.org/10.1007/978-3-031-97196-9_3) [Preprint](https://arxiv.org/abs/2502.07258)
-1. P. Diehl, N. Nader, S. Brandt, and H. Kaiser. Evaluating AI-generated code for C++, Fortran, Go, Java, Julia, MATLAB, Python, R, and Rust. In S. Caino-Lores, D. Zeinalipour, T. D. Doudali, D. E. Singh, G. E. M. Garzón,
-L. Sousa, D. Andrade, T. Cucinotta, D. D’Ambrosio, P. Diehl, M. F. Dolz, A. Jukan, R. Montella, M. Nardelli, M. Garcia-Gasulla, and S. Neuwirth, editors, Euro-Par 2024: Parallel Processing Workshops, pages 243–254, Cham, 2025. Springer Nature Switzerland. [10.1007/978-3-031-90200-0_20](https://doi.org/10.1007/978-3-031-90200-0_20) [Preprint](https://arxiv.org/abs/2405.13101)
-1. Diehl, P. and et al., Preparing for HPC on RISC-V: Examining Vectorization and Distributed Performance of an Astrophysics Application with HPX and Kokkos. In Proceedings of the SC’24 Workshops of The International Conference on High Performance Computing, Network, Storage, and Analysis, SC-W’24, New York, NY, USA, 2024. Association for Computing Machinery. [10.1109/SCW63240.2024.00207](https://doi.ieeecomputersociety.org/10.1109/SCW63240.2024.00207) [Preprint](https://arxiv.org/abs/2407.00026)
-1. Diehl, P., Brandt, S.R., Daiß, G., Kaiser, H. HPX with Spack and Singularity Containers: Evaluating Overheads for HPX/Kokkos Using an Astrophysics Application. In: Diehl, P., Schuchart, J., Valero-Lara, P., Bosilca, G. (eds) Asynchronous Many-Task Systems and Applications. WAMTA 2024. Lecture Notes in Computer Science, vol 14626. Springer, Cham, 2024. [10.1007/978-3-031-61763-8_17](https://doi.org/10.1007/978-3-031-61763-8_17) [Preprint](https://doi.org/10.48550/arXiv.2405.00016)
-1. Strack, A., Taylor, C., Diehl, P., Pflüger, D. Experiences Porting Shared and Distributed Applications to Asynchronous Tasks: A Multidimensional FFT Case-Study. In: Diehl, P., Schuchart, J., Valero-Lara, P., Bosilca, G. (eds) Asynchronous Many-Task Systems and Applications. WAMTA 2024. Lecture Notes in Computer Science, vol 14626. Springer, Cham, 2024. [10.1007/978-3-031-61763-8_11](https://doi.org/10.1007/978-3-031-61763-8_11) [Preprint](https://arxiv.org/abs/2405.00015)
-1. P. Diehl, G. Daiss, S. Brandt, A. Kheirkhahan, H. Kaiser, C. Taylor, and J. Leidel. Evaluating HPX and Kokkos on RISC-V using an astrophysics application Octo-Tiger. In Proceedings of the SC’23 Workshops of The International Conference on High Performance Computing, Network, Storage, and Analysis, SC-W’23, page 1533–1542, New York, NY, USA, 2023. Association for Computing Machinery. [10.1145/3624062.3624230](https://doi.org/10.1145/3624062.3624230) [Preprint](https://arxiv.org/abs/2309.06530)
-1. P. Diehl, M. Morris, S. R. Brandt, N. Gupta, and H. Kaiser. Benchmarking the Parallel 1D Heat Equation Solver in Chapel, Charm++, C++, HPX, Go, Julia, Python, Rust, Swift, and Java. In D. Blanco Heras, G. Pallis, H. Herodotou, D. Balouek, P. Diehl, T. Cojean, K. Fürlinger, M. H. Kirbey, M. Nardelli, P. Di Sanzo, and D. Zeinalipour, editors, Euro-Par 2023: Parallel Processing Workshops, volume 14352 of Lecture Notes in Computer Science (LNCS), pages 120–131, Cham, 2023. Springer Nature Switzerland. [10.1007/978-3-031-48803-0_11](https://link.springer.com/chapter/10.1007/978-3-031-48803-0_11) [Preprint](https://arxiv.org/abs/2307.01117)
-1. P. Diehl, S. R. Brandt, and H. Kaiser. Shared memory parallelism in modern C++ and HPX. In P. Diehl, P. Thoman, H. Kaiser, and L. Kale, editors, Asynchronous Many-Task Systems and Applications, pages 27–38, Cham, 2023. Springer Nature Switzerland [10.1007/978-3-031-32316-4_3](https://link.springer.com/chapter/10.1007/978-3-031-32316-4_3), [Preprint](https://arxiv.org/abs/2302.07191)
-1. N. Wu, I. Gonidelis, S. Liu, Z. Fink, N. Gupta, K. Mohammadiporshokooh, P. Diehl, H. Kaiser, and L. V. Kale. Quantifying Overheads in Charm++ and HPX Using Task Bench. In J. Singer, Y. Elkhatib, D. Blanco Heras, P. Diehl, N. Brown, and A. Ilic, editors, Euro-Par 2022: Parallel Processing Workshops, pages 5–16, Cham, 2023. Springer Nature Switzerland. [10.1007/978-3-031-31209-0_1](https://link.springer.com/chapter/10.1007/978-3-031-31209-0_1) [Preprint](https://arxiv.org/abs/2207.12127)
-1. G. Daiß, P. Diehl, H. Kaiser, and D. Pflüger. Stellar mergers with hpx- kokkos and sycl: Methods of using an asynchronous many-task runtime system with sycl. In Proceedings of the 2023 International Workshop on OpenCL, IWOCL ’23, New York, NY, USA, 2023. Association for Computing Machinery. [10.1145/3585341.3585354](https://doi.org/10.1145/3585341.3585354), [Preprint](https://arxiv.org/abs/2303.08058)
-1. G. Daiß, S. Singanaboina, P. Diehl, H. Kaiser, and D. Pflüger. From merging frameworks to merging stars: Experiences using hpx, kokkos and simd types. In 2022 IEEE/ACM 7th International Workshop on Extreme Scale Programming Models and Middleware (ESPM2), pages 10–19, Los Alamitos, CA, USA, nov 2022. IEEE Computer Society. [10.1109/ESPM256814.2022.00007](https://doi.ieeecomputersociety.org/10.1109/ESPM256814.2022.00007), [Preprint](https://arxiv.org/abs/2210.06439)
-1. G. Daiß, P. Diehl, D. Marcello, A. Kheirkhahan, H. Kaiser, and D. Pflüger. From task-based gpu work aggregation to stellar mergers: Turning fine-grained cpu tasks into portable gpu kernels. In 2022 IEEE/ACM International Workshop on Performance, Portability and Productivity in HPC (P3HPC), pages 89–99, Los Alamitos, CA, USA, Nov 2022. IEEE Computer Society. [10.1109/P3HPC56579.2022.00014](https://doi.ieeecomputersociety.org/10.1109/P3HPC56579.2022.00014), [Preprint](https://arxiv.org/abs/2210.06438)
-1. P. Gadikar, P. Diehl and P. Jha,"Load balancing for distributed nonlocal models within asynchronous many-task systems," in 2021 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW), Portland, OR, USA, 2021 pp. 669-678. [10.1109/IPDPSW52791.2021.00103](https://doi.ieeecomputersociety.org/10.1109/IPDPSW52791.2021.00103) , [Preprint](https://arxiv.org/abs/2102.03819)
-1. N. Gupta et al., "Deploying a Task-based Runtime System on Raspberry Pi Clusters," 2020 IEEE/ACM 5th International Workshop on Extreme Scale Programming Models and Middleware (ESPM2), GA, USA, 2020, pp. 11-20, doi: [10.1109/ESPM251964.2020.00007](https://ieeexplore.ieee.org/abstract/document/9307132), [Preprint](https://arxiv.org/abs/2010.04106)
-1. B. Hasheminezhad, S. Shirzad, N. Wu, P. Diehl, H. Schulz, and H. Kaiser.
-Towards a scalable and distributed infrastructure for deep learning applications. In 2020 IEEE/ACM Fourth Workshop on Deep Learning on
-Supercomputers (DLS), pages 20–30, 2020. [Link](https://ieeexplore.ieee.org/abstract/document/9297125), [Preprint](https://arxiv.org/abs/2010.03012)
-1. Tianyi Zhang, Shahrzad Shirzad, Patrick Diehl, R. Tohid, Weile Wei, and Hartmut Kaiser. An introduction to hpxmp: A modern openmp implementation leveraging hpx, an asynchronous many-task system. In Proceedings of the International Workshop on OpenCL, IWOCL’19, pages 13:1–13:10, 2018. [Link](https://dl.acm.org/citation.cfm?doid=3318170.3318191), [Preprint](https://arxiv.org/abs/1903.03023)
-1. R. Tohid, B. Wagle, S. Shirzad, P. Diehl, A. Serio, A. Kheirkhahan, P. Amini, K. Williams, K. Isaacs, K. Huck, S. Brandt, and H. Kaiser. Asynchronous execution of python code on task-based runtime systems. In 2018 IEEE/ACM 4th International
-Workshop on Extreme Scale Programming Models and Middleware (ESPM2), pages 37–45, Nov 2018. [Link](https://doi.org/10.1109/ESPM2.2018.00009), [Preprint](https://arxiv.org/abs/1810.07591)
-1. P. Diehl, M. Seshadri, T. Heller, and H. Kaiser, Integration of cuda processing within the c++ library for parallelism and concurrency (hpx), in 2018 IEEE/ACM 4th International Workshop on Extreme Scale Programming Models and Middleware (ESPM2),
-Nov 2018, pp. 19–28. [Link](https://doi.org/10.1109/ESPM2.2018.00006), [Preprint](https://arxiv.org/abs/1810.11482)
-1. T. Heller, P. Diehl, Z. Byerly, J. Biddiscombe, and H. Kaiser, HPX - An open source C++ Standard Library for Parallelism and Concurrency, in Proceedings of OpenSuCo 2017, Denver, Colorado USA, November 2017 (OpenSuCo 17), 2017, p. 5.
-1. P. Diehl, M. Bußler, D. Pflüger, S. Frey, T. Ertl, F. Sadlo, and M. A.
-Schweitzer, Extraction of Fragments and Waves After Impact Damage in Particle-Based
-Simulations, Springer International Publishing, Cham, 2017, pp. 17–34 [Link](https://link.springer.com/chapter/10.1007/978-3-319-51954-8_2).
-1. T. Heller, H. Kaiser, P. Diehl, D. Fey, and M. A. Schweitzer, Closing the
-Performance Gap with Modern C++, in High Performance Computing: ISC High Performance 2016 International Workshops, ExaComm, E-MuCoCoS, HPC-IODC, IXPUG,
-IWOPH, P3 MA, VHPC, WOPSSS, Frankfurt, Germany, June 19–23, 2016, Revised Selected Papers, M. Taufer, B. Mohr, and J. M. Kunkel, eds., vol. 9945 of Lecture Notes in
-Computer Science, Springer International Publishing, 2016, pp. 18–31 [Link](https://link.springer.com/chapter/10.1007/978-3-319-46079-6_2).
-1. F. Franzelin, P. Diehl, and D. Pflüger, Non-intrusive uncertainty quantification
-with sparse grids for multivariate peridynamic simulations, in Meshfree Methods for Partial Differential Equations VII, M. Griebel and M. A. Schweitzer, eds., vol. 100 of Lecture
-Notes in Computational Science and Engineering, Springer International Publishing, 2014,
-pp. 115–143 [Link](https://link.springer.com/chapter/10.1007%2F978-3-319-06898-5_7).
-1. -- , Simulation of wave propagation and impact damage in brittle materials using peridynamics, in Recent Trends in Computational Engineering – CE2014, M. Mehl, M. Bischoff,
-and M. Schäfer, eds., vol. 105 of Lecture Notes in Computational Science and Engineering,
-Springer, 2015, pp. 251–265 [Link](https://link.springer.com/chapter/10.1007%2F978-3-319-22997-3_15).
-1. P. Diehl and M. A. Schweitzer, Efficient neighbor search for particle methods on
-GPUs, in Meshfree Methods for Partial Differential Equations VII, M. Griebel and M. A.
-Schweitzer, eds., vol. 100 of Lecture Notes in Computational Science and Engineering,
-Springer, 2014, pp. 81–95 [Link](https://link.springer.com/chapter/10.1007/978-3-319-06898-5_5).
+{% bibliography -f publications -q @inproceedings --group_by none %}
 
 
 </details>
@@ -482,14 +382,7 @@ Springer, 2014, pp. 81–95 [Link](https://link.springer.com/chapter/10.1007/978
 <details markdown="1">
 <summary><strong>Technical Reports</strong></summary>
 
-1. P. Diehl, Porting Octo-Tiger, an astrophysics program simulating the evolution of star systems based on the fast multipole method on adaptive Octrees, HPCI User Report, [Link](https://www.hpci-office.jp/output/hp210311/outcome.pdf?1668567633)
-1. Diehl, Patrick, et al. "Distributed, combined CPU and GPU profiling within HPX using APEX." arXiv preprint [arXiv:2210.06437](https://arxiv.org/abs/2210.06437) (2022).
-1. I. P. Demeshko, P. Diehl, B. Adelstein-Lelbach, R. Buch, H. Kaiser, L. S.Kale, Z. Khatami, A. Koniges, and S. Shirzad. TBAA20: Task-BasedAlgorithms and Applications. Technical Report LA-UR-21-20928, Los Alamos National Laboratory, 2021, [Link](https://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-21-20928)
-1. P. Diehl, S. Prudhomme, and P. Seleson. Workshop on experimental and computational fracture mechanics 2020. Technical Report ORNL/TM-2020/1714, Oak Ridge National Laboratory. [Link](https://info.ornl.gov/sites/publications/Files/Pub146693.pdf)
-1. T. ZHANG, S. SHIRZAD, B. WAGLE, A. S. LEMOINE, P. DIEHL, AND H. KAISER, Supporting
-openmp 5.0 tasks in hpxmp – a study of an openmp implementation within task based
-runtime systems, tech. rep., arXiv, 2020. [Link](https://arxiv.org/abs/2002.07970)
-1. P. Diehl, R. Lipton, and M. A. Schweitzer, Numerical verification of a bond-based softening peridynamic model for small displacements: Deducing material parameters from classical linear theory, tech. rep., Institut für Numerische Simulation, 2016 [Link](http://schweitzer.ins.uni-bonn.de/publications/pdfs/diehl_siam_mulitscale2016.pdf).
+{% bibliography -f publications -q @techreport --group_by none %}
 
 </details>
 
@@ -608,18 +501,15 @@ Applications. Particles 2013, 2013-09-18–2013-09-20, Stuttgart, Germany.
 <details markdown="1">
 <summary><strong>Posters</strong></summary>
 
-
-1. Patrick Diehl and Daniel S. Katz, JOSS – The Journal of Open Source Software. 2nd Annual Conference of the US Research Software Engineer Association, 2024-10-15–2024-10-17, Albuquerque, US. [Poster](https://zenodo.org/records/13942443)
-1. Patrick Diehl, Numerical verification of the bond-based peridynamic softening model against classical theory. Nonlocal Models in Mathematics, Computation, Science, and Engineering, 2015-11-26–2015-11-28, Oak Ridge, US. [Poster](https://zenodo.org/records/13952008)
-1. --, Applying Tools and Techniques from Software Engineering in Computational Mechanics. 12th U.S. National Congress on Computational Mechanics (USNCCM12), 2013-07-21–2013-07-25, Raleigh, US. [Poster](https://zenodo.org/records/13951946)
+{% bibliography -f publications -q @misc -q @*[keywords ~= poster] --group_by none %}
 
 </details>
 
 <details markdown="1">
 <summary><strong>Raw Experimental Data</strong></summary>
 
+{% bibliography -f publications -q @misc -q @*[keywords ~= experiment] --group_by none %}
 
-1. Ilyass Tabiai, Rolland Delorme, Patrick Diehl, Louis Laberge Lebel, & Martin Lévesque. (2018). PMMA 3 point bending test until failure loaded in displacement [Data set](http://doi.org/10.5281/zenodo.1172068). Zenodo
 
 </details>
 
