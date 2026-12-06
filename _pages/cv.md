@@ -341,21 +341,21 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 <details markdown="1">
 <summary><strong>Books</strong></summary>
 
-{% bibliography -f publications -q @book --group_by none %}
+{% bibliography -f publications -q @book --group_by none --sort_by year --order descending %}
 
 </details>
 
 <details markdown="1">
 <summary><strong>Edited Books</strong></summary>
 
-{% bibliography -f publications -q @proceedings --group_by none %}
+{% bibliography -f publications -q @proceedings --group_by none --sort_by year --order descending  %}
 
 </details>
 
 <details open markdown="1">
 <summary><strong>Journal Articles</strong></summary>
 
-{% bibliography -f publications -q @article --group_by none %}
+{% bibliography -f publications -q @article --group_by none --sort_by year --order descending %}
 
 
 </details>
@@ -363,7 +363,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 <details markdown="1">
 <summary><strong>Series and Conference Contributions</strong></summary>
 
-{% bibliography -f publications -q @inproceedings --group_by none %}
+{% bibliography -f publications -q @inproceedings --group_by none --sort_by year --order descending %}
 
 
 </details>
@@ -371,18 +371,14 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 <details markdown="1">
 <summary><strong>Short Papers</strong></summary>
 
-1. S. R. Brandt and P. Diehl. Locking Down Science Gateways. In Proceedings of Gateways 2024. Science Gateways Community Institute (SGCI), 2024 [Link](https://zenodo.org/records/13868761)
-1. Bhattacharya, D, Diehl, P, & Lipton, RP. "Peridynamics for Quasistatic Fracture Modeling." Proceedings of the ASME 2021 International Mechanical Engineering Congress and Exposition. Volume 12: Mechanics of Solids, Structures, and Fluids; Micro- and Nano- Systems Engineering and Packaging. Virtual, Online. November 1–5, 2021. V012T12A041. ASME. [10.1115/IMECE2021-70793](https://doi.org/10.1115/IMECE2021-70793) [Preprint](https://arxiv.org/abs/2107.14665)
-1. P. Diehl and S. R. Brandt, Interactive C++ code development using C++Explorer and GitHub Classroom for educational purposes, In Proceedings of Gateways 2020, Science Gateways Community Institute (SGCI), [Link](https://osf.io/qbtj3/)
-1. Schatz K, Müller C, Gralka P, Heinemann M, Straub A, Schulz C, Braun M, Rau T, Becher M, Diehl P, Marcello D. Visual Analysis of Structure Formation in Cosmic Evolution. In 2019 IEEE Scientific Visualization Conference (SciVis) 2019 Oct 20 (pp. 33-41). IEEE. [Link](https://ieeexplore.ieee.org/abstract/document/8968855), [Preprint](https://www.semanticscholar.org/paper/Visual-Analysis-of-Structure-Formation-in-Cosmic-Schatz-M%C3%BCller/2276478c287db900d99c443dfb95160dbd76a640)
-,[Poster](https://megamol.org/wp-content/uploads/2019/10/poster2-reduced.jpg), and [Video](https://www.youtube.com/watch?v=ykn3ewqWUcw)
+{% bibliography -f publications -q @inproceedings -q @*[keywords ~= short] --group_by none --sort_by year --order descending %}
 
 </details>
 
 <details markdown="1">
 <summary><strong>Technical Reports</strong></summary>
 
-{% bibliography -f publications -q @techreport --group_by none %}
+{% bibliography -f publications -q @techreport --group_by none --sort_by year --order descending %}
 
 </details>
 
@@ -499,16 +495,17 @@ Applications. Particles 2013, 2013-09-18–2013-09-20, Stuttgart, Germany.
 </details>
 
 <details markdown="1">
+
 <summary><strong>Posters</strong></summary>
 
-{% bibliography -f publications -q @misc -q @*[keywords ~= poster] --group_by none %}
+{% bibliography -f publications -q @misc -q @*[keywords ~= poster] --group_by none --sort_by year --order descending %}
 
 </details>
 
 <details markdown="1">
 <summary><strong>Raw Experimental Data</strong></summary>
 
-{% bibliography -f publications -q @misc -q @*[keywords ~= experiment] --group_by none %}
+{% bibliography -f publications -q @misc -q @*[keywords ~= experiment] --group_by none --sort_by year --order descending %}
 
 
 </details>
