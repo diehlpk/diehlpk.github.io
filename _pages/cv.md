@@ -386,7 +386,7 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 <details markdown="1">
 <summary><strong>Invited Talks and Presentations</strong></summary>
 
-{% bibliography -f publications -q "@misc[keywords!~poster && keywords!~experiment]" --group_by none --sort_by year --order descending %}
+{% bibliography -f publications -q  @misc -q @*[keywords ~= talk] --group_by none --sort_by year --order descending %}
 
 </details>
 
