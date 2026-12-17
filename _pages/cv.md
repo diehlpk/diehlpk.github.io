@@ -325,16 +325,10 @@ prediction and experimental design ([Link](http://wfm2020.usacm.org/))
 <a id="publications"></a>
 
 <details open markdown="1">
-<summary><strong>In Preparation</strong></summary>
+<summary><strong>Preprints</strong></summary>
 
 
-* Computational Mathematics
-    1. Coupling of Local and Nonlocal Problems Using Local Boundary Conditions (submitted) [Preprint](https://arxiv.org/abs/2607.22672)
-    1. High-order integration rules for peridynamic modeling in one and two dimensions
-    1. Physical model of deformation and rupture of blood vessels in the human cardiovascular system
-* Computer Science
-    1.  GTBench: A Curriculum-Grounded Benchmark for Evaluating LLMs as Mathematical Research Assistants in Graph Theory (submitted) [Preprint](https://arxiv.org/abs/2606.03144)
-    1. Porting and Benchmarking Chapel on Emerging RISC-V Hardware: an HPC Viability Study (accepted) [Preprint](https://arxiv.org/abs/2608.14799)
+{% bibliography -f publications -q @inproceedings -q @*[keywords ~= preprint] --group_by none --sort_by year --order descending %}
 
 </details>
 
